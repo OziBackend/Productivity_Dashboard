@@ -1,24 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import TaskManager from "./components/TaskManager";
+import Notes from "./components/Notes";
+import Clock from "./components/Clock";
+import Counter from "./components/Counter";
+import ThemeToggle from "./components/ThemeToggle";
+import { ThemeProvider } from "./context/ThemeContext";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeProvider>
+      <div className="container">
+        <h1>🚀 Productivity Dashboard</h1>
+        <ThemeToggle />
+        <Clock />
+        <TaskManager />
+        <Notes />
+        <Counter />
+      </div>
+    </ThemeProvider>
   );
 }
 
