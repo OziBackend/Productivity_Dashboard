@@ -13,20 +13,20 @@ This project has all basics of `React` + All the major `Hooks`
 ### 🛠 Features + Hooks Covered
 
 1. Task Manager (Add/Delete/Complete Tasks)
-        `useState` → Manage tasks list
-        `useEffect` → Store tasks in localStorage
-        `useRef` → Auto-focus input field
+    a. `useState` → Manage tasks list
+    b. `useEffect` → Store tasks in localStorage
+    c. `useRef` → Auto-focus input field
 2. Notes Section
-        `useState` → Manage notes
-        `useEffect` → Persist notes in localStorage
+    a. `useState` → Manage notes
+    b. `useEffect` → Persist notes in localStorage
 3. Clock Component
-        `useEffect` with cleanup → Real-time clock updates
+    a. `useEffect` with cleanup → Real-time clock updates
 4. Theme Toggle (Dark/Light)
-        `useContext` → Global theme state
-        `useEffect` → Apply theme to <body>
+    a. `useContext` → Global theme state
+    b. `useEffect` → Apply theme to <body>
 5. Search & Filter Tasks
-        `useMemo` → Optimize filtering tasks
+    a. `useMemo` → Optimize filtering tasks
 6. Counter Demo
-        `useReducer` → Demonstrate reducer pattern
+    a. `useReducer` → Demonstrate reducer pattern
 7. Custom Hook
-        Create `useLocalStorage` hook to reuse logic
+    a. Create `useLocalStorage` hook to reuse logic
